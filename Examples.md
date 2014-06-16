@@ -30,3 +30,9 @@ rrt_browse()
 ```
 
 Should open up a web page in your default browser
+
+Or get a list of repositories on the command line 
+
+```r
+rrt_repos_list()
+```
