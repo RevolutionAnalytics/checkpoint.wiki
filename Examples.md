@@ -1,1 +1,17 @@
 ## Some examples...
+
+First, install `RRT`
+
+```r
+install.packages("devtools")
+devtools::install_github("RevolutionAnalytics/RRT")
+library("RRT")
+```
+
+Create an RRT repository
+
+```r
+rrt_init()
+```
+
+You should now have a RRT repository
