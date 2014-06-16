@@ -16,5 +16,4 @@
 --with-readline`  
 
 `make`  
-`sudo make install`  
-`sudo make install info`  
+`sudo make install`   
