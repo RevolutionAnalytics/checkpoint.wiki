@@ -1,6 +1,6 @@
 ## Install system packages to get started
 
-`sudo aptitude install r-base r-base-dev xorg-dev texlive-fonts-extra`  
+`sudo aptitude install r-base r-base-dev texlive-fonts-extra`  
 
 ## Download and install R 3.1
 
