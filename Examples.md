@@ -31,6 +31,8 @@ rrt_browse()
 
 Should open up a web page in your default browser
 
+![](http://f.cl.ly/items/3R032L3L3j422A03252i/Screen%20Shot%202014-06-16%20at%206.28.50%20PM.png)
+
 Or get a list of repositories on the command line 
 
 ```r
