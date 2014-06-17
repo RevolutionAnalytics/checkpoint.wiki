@@ -1,6 +1,8 @@
-## Some examples...
+* [Install `RRT`](#install)
+* 
+* 
 
-### First, install `RRT`
+### Install `RRT`
 
 ```r
 install.packages("devtools")
