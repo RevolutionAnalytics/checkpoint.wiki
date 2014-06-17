@@ -37,7 +37,7 @@ You can click on each green button to get to more detailed data for each reposit
 
 ![](http://f.cl.ly/items/0f0o2M1W243v3U1F1P43/Screen%20Shot%202014-06-16%20at%206.30.04%20PM.png)
 
-Or get a list of repositories on the command line 
+### Or get a list of repositories within R
 
 ```r
 rrt_repos_list()
