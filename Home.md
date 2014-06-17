@@ -1,4 +1,4 @@
-RRT = Reproducibile R Toolkit
+## RRT = Reproducibile R Toolkit
 
 `RRT` is a package to help do reproducible work in R. 
 
