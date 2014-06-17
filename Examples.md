@@ -2,6 +2,9 @@
 * [Create an RRT repository](#create-an-rrt-repository)
     * [w/o user input](#create-a-repo-without-user-input)
     * [w/ user input](#or-create-a-repo-interactively)
+* [Refresh repository](#refresh-repository)
+* [Install packages](#install-packages-in-a-repository)
+* [Package compatibility check](#package-compatibility-check)
 * [Browse your RRT repositories](#browse-your-rrt-repositories)
 * [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
 
@@ -74,6 +77,18 @@ Writing repository manifest...
 
 >>> RRT initialization completed.
 ```
+
+### Refresh repository
+
+asdfadf
+
+### Install packages
+
+asdfadf
+
+### Package compatibility check
+
+asdfadf
 
 ### Browse your RRT repositories
 
