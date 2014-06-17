@@ -22,7 +22,7 @@ library("RRT")
 #### Create a repo without user input
 
 ```r
-rrt_init()
+rrt_init("~/mynewrepository")
 ```
 
 ```r
@@ -80,11 +80,40 @@ Writing repository manifest...
 
 ### Refresh repository
 
-asdfadf
+`rrt_refresh()` is used to update the packages installed locally in your repository by looking through the repository files again for new packages. After we initiated a new repo above with `rrt_init()` we may add some code in a `code.R` file. Then we want to update the packages in the repo, which can be done with `rrt_refresh()`. 
+
+```r
+rrt_refresh("~/mynewrepository")
+```
+
+```r
+Checking to make sure repository exists...
+Checking to make sure rrt directory exists inside your repository...
+Looking for packages used in your repository...
+Getting new packages...
+Creating new folders: ~/mynewrepository/rrt/lib/x86_64-apple-darwin13.1.0/3.1.0/src/contrib
+trying URL 'http://cran.r-project.org/src/contrib/plyr_1.8.1.tar.gz'
+Content type 'application/x-gzip' length 393233 bytes (384 Kb)
+opened URL
+==================================================
+downloaded 384 Kb
+
+trying URL 'http://cran.r-project.org/src/contrib/Rcpp_0.11.2.tar.gz'
+Content type 'application/x-gzip' length 2004313 bytes (1.9 Mb)
+opened URL
+==================================================
+downloaded 1.9 Mb
+
+Writing repository manifest...
+
+>>> RRT refresh completed.
+```
+
+As you can see `rrt_refresh()` scans the repo for new packages used, downloads them if any new ones, and updates the manifest file.
 
 ### Install packages
 
-asdfadf
+This will be done by `rrt_compat()` - this function is not done yet...
 
 ### Package compatibility check
 
