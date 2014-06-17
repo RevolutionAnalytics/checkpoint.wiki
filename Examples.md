@@ -1,6 +1,9 @@
 * [Install RRT](#install-rrt)
-* [Create an RRT repository](#)
-* [asdf](#)
+* [Create an RRT repository](#create-an-rrt-repository)
+    * [w/o user input](#create-a-repo-without-user-input)
+    * [w/ user input](#or-create-a-repo-interactively)
+* [Browse your RRT repositories](#browse-your-rrt-repositories)
+* [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
 
 ### Install `RRT`
 
@@ -88,7 +91,7 @@ You can click on each green button to get to more detailed data for each reposit
 
 ![](http://f.cl.ly/items/0f0o2M1W243v3U1F1P43/Screen%20Shot%202014-06-16%20at%206.30.04%20PM.png)
 
-### Or get a list of repositories within R
+### Get a list of repositories within R
 
 ```r
 rrt_repos_list()
