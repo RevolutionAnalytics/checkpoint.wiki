@@ -113,11 +113,11 @@ As you can see `rrt_refresh()` scans the repo for new packages used, downloads t
 
 ### Install packages
 
-This will be done by `rrt_compat()` - this function is not done yet...
+`rrt_init()` and `rrt_refresh()` do not install any packages. Packages are downloaded, but not installed yet. The installation process is separate on purpose, but if needed could become part of the initialization and/or refresh functions. 
 
 ### Package compatibility check
 
-asdfadf
+This will be done by `rrt_compat()` - this function is not done yet...
 
 ### Browse your RRT repositories
 
