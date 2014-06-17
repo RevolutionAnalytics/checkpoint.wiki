@@ -7,6 +7,7 @@
 * [Package compatibility check](#package-compatibility-check)
 * [Browse your RRT repositories](#browse-your-rrt-repositories)
 * [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
+* [Starting R from a repo](#starting-r-from-a-repo)
 
 ### Install `RRT`
 
@@ -199,3 +200,7 @@ $SystemRequirements
 $repo_root
 [1] "~/howdydoody/"
 ```
+
+### Starting R from a repo
+
+If you start R from a RRT repository R will use the repository specific `.Rprofile` file and look for packages in the repository to install instead of the global R packages library. 
