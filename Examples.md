@@ -1,4 +1,4 @@
-* [Install `RRT`](#install-rrt)
+* [Install RRT](#install-rrt)
 * 
 * 
 
