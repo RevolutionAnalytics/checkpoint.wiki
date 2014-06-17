@@ -11,19 +11,68 @@ library("RRT")
 
 ### Create an RRT repository
 
+#### Create a repo without user input
+
 ```r
 rrt_init()
 ```
 
+```r
+Checking to see if repository exists already...
+Creating repository ~/mynewrepository
+Checing to make sure rrt directory exists inside your repository...
+Creating rrt directory ~/mynewrepository/rrt/lib/x86_64-apple-darwin13.1.0/3.1.0
+Looking for packages used in your repository...
+Writing repository manifest...
+
+>>> RRT initialization completed.
+```
 You should now have a RRT repository
 
 #### Or create a repo interactively
+
+This process will ask you questions
 
 ```r
 rrt_init(interactive=TRUE)
 ```
 
+```r
+Repository name (default: random name generated):
+somenewrepo # user entered
+
+Repository path (default: home directory + repository name):
+ # user left blank
+
+Repository author(s) (default: left blank):
+Scott Chamberlain # user entered
+
+Repo license (default: MIT):
+GPL-2 # user entered
+
+Repo description (default: left blank):
+A repository for research on x, y, and z # user entered
+
+Repo remote git or svn repo (default: left blank):
+https://github.com/sckott/somenewrepo # user entered
+```
+
+With similar message as above for other checks
+
+```r
+Checking to see if repository exists already...
+Creating repository /Users/sacmac/somenewrepo
+Checing to make sure rrt directory exists inside your repository...
+Creating rrt directory /Users/sacmac/somenewrepo/rrt/lib/x86_64-apple-darwin13.1.0/3.1.0
+Looking for packages used in your repository...
+Writing repository manifest...
+
+>>> RRT initialization completed.
+```
+
 ### Browse your RRT repositories
+
+This function uses `rrt_repos_list()` (see below) internally, and uses the `whisker` R package to build a series of web pages to easily understand what RRT repos exist on your machine, their details, etc. 
 
 ```r
 rrt_browse()
@@ -41,4 +90,48 @@ You can click on each green button to get to more detailed data for each reposit
 
 ```r
 rrt_repos_list()
+```
+
+```r
+No. repos: 8 
+First 10 repo ids : 29307e120a662d571bfd9fa1395f426e, 277c8be765b8fa66fb8180204459d408, 8ebc7000ea66165b24ba492d99a729fc, 543e3adeb00dfec82628addcb2dffbb4, 4177de12146511bf69a6d6cec69eb8d2, 1a6f0d8a387c0854464d260da141a9ea, 837809181e43446a37f550c0ef38c125, 0b34a89dda7b251d24c39fd90bf9881c
+```
+
+```r
+rrt_repos_list()[[1]]
+```
+
+```r
+$repo
+[1] "~/howdydoody//rrt/rrt_manifest.txt"
+
+$InstalledWith
+[1] "RRT"
+
+$InstalledFrom
+[1] "source"
+
+$RRT_version
+[1] "0.0.1"
+
+$R_version
+[1] "3.1.0"
+
+$DateCreated
+[1] "2014-20-16"
+
+$PkgsInstalledAt
+[1] "/Users/sacmac/howdydoody//rrt/lib/x86_64-apple-darwin13.1.0/3.1.0"
+
+$RepoID
+[1] "29307e120a662d571bfd9fa1395f426e"
+
+$Packages
+[1] "colorspace,dichromat,digest,ggplot2,gtable,labeling,MASS,munsell,plyr,proto,RColorBrewer,Rcpp,reshape2,scales,stringr,lattice"
+
+$SystemRequirements
+[1] ""
+
+$repo_root
+[1] "~/howdydoody/"
 ```
