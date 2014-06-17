@@ -115,6 +115,21 @@ As you can see `rrt_refresh()` scans the repo for new packages used, downloads t
 
 `rrt_init()` and `rrt_refresh()` do not install any packages. Packages are downloaded, but not installed yet. The installation process is separate on purpose, but if needed could become part of the initialization and/or refresh functions. 
 
+`rrt_install()` installs packages into the repository itself
+
+```r
+rrt_install("~/mynewrepository")
+```
+
+```r
+Checking to make sure repository exists...
+Checing to make sure rrt directory exists inside your repository...
+Looking for packages used in your repository...
+Installing packages...
+
+...cutoff
+```
+
 ### Package compatibility check
 
 This will be done by `rrt_compat()` - this function is not done yet...
