@@ -3,7 +3,7 @@
     * [w/o user input](#create-a-repo-without-user-input)
     * [w/ user input](#or-create-a-repo-interactively)
 * [Refresh repository](#refresh-repository)
-* [Install packages](#install-packages-in-a-repository)
+* [Install packages](#install-packages)
 * [Package compatibility check](#package-compatibility-check)
 * [Browse your RRT repositories](#browse-your-rrt-repositories)
 * [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
