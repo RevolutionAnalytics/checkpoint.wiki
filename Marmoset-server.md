@@ -8,7 +8,7 @@
 Marmoset is a distribution of R that focuses on reproducibility.  
 Current feature sets include the Reproducible R Toolkit (RRT)
 
-### MRAN (Marmoset R Archive Network
+### MRAN (Marmoset R Archive Network)
 
 MRAN is downstream of CRAN. MRAN is a series of snapshots that are taken X times per day, and each snapshot, unlike CRAN, holds all packages versions, including archived versions. Snapshots are done using [zfs](http://open-zfs.org/wiki/Main_Page). The MRAN server is specifically using [ZFS-on-Linux](http://zfsonlinux.org/) 
 `zfs` was chosen as the snapshot process is very space efficient and atomic. zfs snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.   
