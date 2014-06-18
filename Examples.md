@@ -8,6 +8,7 @@
 * [Browse your RRT repositories](#browse-your-rrt-repositories)
 * [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
 * [Starting R from a repo](#starting-r-from-a-repo)
+* [Get packages from Marmoset ](#get-packages-from-marmoset)
 
 ### Install `RRT`
 
