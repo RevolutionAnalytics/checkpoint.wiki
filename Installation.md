@@ -1,5 +1,7 @@
 **Installation**
 
+Get dependencies (`git2r` and `miniCRAN`) that are not on CRAN
+
 ```coffee
 install.packages("devtools")
 library("devtools")
