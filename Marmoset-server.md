@@ -1,7 +1,7 @@
 * [What is Marmoset?](#what-is-marmoset)
-* [Snapshots](#snapshots)
-* [Diffs](#diffs)
-* [Metadata](#metadata)
+* [MRAN](#MRAN)
+* [Diffs](#Diffs)
+* [Metadata](#Metadata)
 
 ### What is Marmoset?
 
