@@ -7,14 +7,18 @@
 
 Marmoset is a distribution of R that focuses on reproducibility. Current feature sets include the Reproducible R Toolkit (RRT)
 
-### Snapshots
+### MRAN (Marmoset R Archive Network
 
-Snapshots are taken X times per day, and each snapshot, unlike CRAN, holds all packages versions, including archived versions. Snapshots are done using [zfs](http://open-zfs.org/wiki/Main_Page).  All snapshots are exposed at http://marmoset.revolutionanalytics.com/snapshots/.
+MRAN is downstream of CRAN. MRAN is a series of snapshots that are taken X times per day, and each snapshot, unlike CRAN, holds all packages versions, including archived versions. Snapshots are done using [zfs](http://open-zfs.org/wiki/Main_Page). The MRAN server is specifically using [ZFS-on-Linux](http://zfsonlinux.org/) 
+`zfs` was chosen as the snapshot process is very space efficient and atomic. zfs snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.   
+All MRAN snapshots are exposed at http://marmoset.revolutionanalytics.com/snapshots/.
 
 ### Diffs
 
-Diffs are taken between the most recent snapshot and the previous one so that one can see differences between them. The output of the diffs are exposed at http://marmoset.revolutionanalytics.com/diffs/
+Diffs are taken between the most recent snapshot and the previous snapshot so that RRT or a user can compare differences between them.  
+The `zfs diff` command is the method that diffs are created with.
+The output of the diffs are exposed at http://marmoset.revolutionanalytics.com/diffs/
 
 ### Metadata
 
-Marmoset holds metadata from each 3 hour snapshot of CRAN. Right now it only holds basic metadata, but will hold other metadata in the future. All metadata is exposed at http://marmoset.revolutionanalytics.com/metadata/.
+Marmoset holds metadata from each 3 hour snapshot of CRAN. Right now it only holds basic metadata, but will hold additional metadata in the future. All metadata is exposed at:  http://marmoset.revolutionanalytics.com/metadata/.
