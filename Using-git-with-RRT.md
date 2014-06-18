@@ -27,17 +27,28 @@ Start at the `git-scm` [downloads page](http://git-scm.com/downloads) to install
 
 #### Install git2r
 
-asdfasfad
+```coffee
+install.packages("devtools")
+library("devtools")
+devtools::install_github("ropensci/git2r")
+library("git2r")
+```
 
 #### Initialize git
 
-asdfasfad
+`init` initializes a git repo in your current RRT repository
 
+```coffee
+repo <- init("path/to/RRT/repository")
+```
 
 #### Add files to be tracked
 
-asdfasfad
+Add one file at a time.
 
+```coffee
+add(object=repo, path="code.R")
+```
 
 #### Commit files
 
