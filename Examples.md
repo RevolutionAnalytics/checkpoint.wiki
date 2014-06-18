@@ -204,3 +204,35 @@ $repo_root
 ### Starting R from a repo
 
 If you start R from a RRT repository R will use the repository specific `.Rprofile` file and look for packages in the repository to install instead of the global R packages library. 
+
+### Get packages from Marmoset 
+
+Note: this doesn't install them, only downloads them. 
+
+```r
+pkgs_marmoset(date='2014-06-17', user='sckott', outdir="~/marmoset_snaps/stuff/",   pkgs=c("plyr_1.8.1","ggplot2_1.0.0"))
+```
+
+Snapshots are done a number of times each day, so a date input is used to check what snapshots are available for that date. If there is more than one, the options are listed, and you press the number of the row that corresponds to the snapshot you want to use. Then `rsync` is used to download the package(s) to the directory you specify in the `outdir` parameter. Currently, you have to specify package and version number as `package_ver`.
+
+```r
+        snapshots
+1 2014-06-17_0227
+2 2014-06-17_0229
+3 2014-06-17_0500
+4 2014-06-17_0800
+5 2014-06-17_1100
+6 2014-06-17_1400
+7 2014-06-17_1700
+8 2014-06-17_2000
+9 2014-06-17_2300
+
+More than one snapshot matching your date found 
+Enter rownumber of snapshot (other inputs will return 'NA'):
+
+1: 1
+receiving file list ... done
+
+sent 36 bytes  received 61 bytes  38.80 bytes/sec
+total size is 1568423  speedup is 16169.31
+```
