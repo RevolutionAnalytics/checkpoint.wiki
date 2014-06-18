@@ -5,7 +5,8 @@
 
 ### What is Marmoset?
 
-Marmoset is a distribution of R that focuses on reproducibility. Current feature sets include the Reproducible R Toolkit (RRT)
+Marmoset is a distribution of R that focuses on reproducibility.  
+Current feature sets include the Reproducible R Toolkit (RRT)
 
 ### MRAN (Marmoset R Archive Network
 
