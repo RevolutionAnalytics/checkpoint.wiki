@@ -6,7 +6,7 @@
     * [Add files to be tracked](#add-files-to-be-tracked)
     * [Commit files](#commit-files)
     * [Push to remote repository](#push-to-remote-repository)
-* [Collaborate](#collaborate)
+* [Collaborate/Share](#collaborate-or-share)
     * [Github](#github)
     * [Bitbucket](#bitbucket)
 
@@ -68,7 +68,7 @@ commit(object=repo, message="I changed the plotting function to output a jpg")
 ```
 
 
-### Collaborate
+### Collaborate or Share
 
 Using git locally is great for tracking changes. However, to collaborate with others, and to have a backup online, and take advantage of others finding your great work, it's a good idea to host your git repos on the web. The most widely used is Github. Another we'll show it Bitbucket. 
 
