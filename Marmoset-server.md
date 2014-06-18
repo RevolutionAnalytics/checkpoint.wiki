@@ -11,16 +11,16 @@ Current feature sets include the Reproducible R Toolkit (RRT)
 ### MRAN (Marmoset R Archive Network)
 
 MRAN is downstream of CRAN. MRAN is a series of snapshots that are taken X times per day, and each snapshot, unlike CRAN, holds all packages versions, including archived versions. Snapshots are created using [ZFS](http://open-zfs.org/wiki/Main_Page). The MRAN server is specifically using [ZFS-on-Linux](http://zfsonlinux.org/).  
-ZFS was chosen as the snapshot method for MRAN as it works on the block level, not the file level like many other tools. It is very space efficient and atomic. ZFS snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.  
-MRAN snapshots are taken using the GMT time zone.  
-All MRAN snapshots are exposed at http://marmoset.revolutionanalytics.com/snapshots/.
+ZFS was chosen as the snapshot method for MRAN as it works on the block level, not the file level like many other tools. It is also very space efficient. ZFS snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.  
+MRAN snapshots are taken using the GMT time zone as the basis for dates.  
+All MRAN snapshots are exposed at http://marmoset.revolutionanalytics.com/snapshots/
 
 ### Diffs
 
-Diffs are taken between the most recent snapshot and the previous snapshot so that RRT or a user can compare differences between them.  
-The `zfs diff` command is the method that diffs are created with.
+The `zfs diff` command is the method that diffs are created with. Diffs are taken between the most recent snapshot and the previous snapshot so that RRT or a user can compare differences between them.  
+
 The output of the diffs are exposed at http://marmoset.revolutionanalytics.com/diffs/
 
 ### Metadata
 
-Marmoset holds metadata from each 3 hour snapshot of CRAN. Right now it only holds basic metadata, but will hold additional metadata in the future. All metadata is exposed at:  http://marmoset.revolutionanalytics.com/metadata/.
+Marmoset holds metadata from each 3 hour snapshot of CRAN. Right now it only holds basic metadata, but will hold additional metadata in the future. All metadata is exposed at:  http://marmoset.revolutionanalytics.com/metadata/
