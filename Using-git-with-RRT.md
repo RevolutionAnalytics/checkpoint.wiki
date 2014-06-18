@@ -6,6 +6,9 @@
     * [Add files to be tracked](#add-files-to-be-tracked)
     * [Commit files](#commit-files)
     * [Push to remote repository](#push-to-remote-repository)
+* [Collaborate](#collaborate)
+    * [Github](#github)
+    * [Bitbucket](#bitbucket)
 
 ### What is git?
 
@@ -62,4 +65,24 @@ commit(object=repo, message="I changed the plotting function to output a jpg")
 
 ```coffee
 # Not done yet
+```
+
+
+### Collaborate
+
+Using git locally is great for tracking changes. However, to collaborate with others, and to have a backup online, and take advantage of others finding your great work, it's a good idea to host your git repos on the web. The most widely used is Github. Another we'll show it Bitbucket. 
+
+`RRT` has a function to create a Github repository called `rrt_github`, and another for Bitbucket called `rrt_bitbucket`
+
+
+#### Github
+
+```coffee
+rrt_github(name="helloworld", description='description of repository')
+```
+
+#### Bitbucket
+
+```coffee
+rrt_bitbucket(name="newrepo", description="description of repository")
 ```
