@@ -25,6 +25,8 @@ Start at the `git-scm` [downloads page](http://git-scm.com/downloads) to install
 
 ### git in RRT
 
+There are many ways to use git. You can use git from the command line/terminal if you want, or from within the RStudio IDE. A third option, which is show below, is using the R package `git2r`, which wraps the `libgit2` C library, within R itself. The advantage of this 3rd option is that you don't have to leave R to take advantage of git version control.  
+
 #### Install git2r
 
 ```coffee
@@ -52,10 +54,12 @@ add(object=repo, path="code.R")
 
 #### Commit files
 
-asdfasfad
-
+```coffee
+commit(object=repo, message="I changed the plotting function to output a jpg")
+```
 
 #### Push to remote repository
 
-asdfasfad
-
+```coffee
+# Not done yet
+```
