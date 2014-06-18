@@ -1,5 +1,5 @@
 * [What is Marmoset?](#what-is-marmoset)
-* [MRAN](#MRAN)
+* [MRAN](#mran-marmoset-r-archive-network)
 * [Diffs](#Diffs)
 * [Metadata](#Metadata)
 
