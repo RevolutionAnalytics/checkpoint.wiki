@@ -249,7 +249,7 @@ If you start R from a RRT repository R will use the repository specific `.Rprofi
 Note: this doesn't install them, only downloads them. 
 
 ```r
-pkgs_marmoset(date='2014-06-17', user='sckott', outdir="~/marmoset_snaps/stuff/",   pkgs=c("plyr_1.8.1","ggplot2_1.0.0"))
+pkgs_marmoset(pkgs=c("plyr","ggplot2"), outdir="~/marmoset_snaps/stuff/")
 ```
 
 Snapshots are done a number of times each day, so a date input is used to check what snapshots are available for that date. If there is more than one, the options are listed, and you press the number of the row that corresponds to the snapshot you want to use. Then `rsync` is used to download the package(s) to the directory you specify in the `outdir` parameter. Currently, you have to specify package and version number as `package_ver`.
