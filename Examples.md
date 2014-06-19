@@ -231,10 +231,6 @@ $repo_root
 [1] "~/howdydoody/"
 ```
 
-### Starting R from a repo
-
-If you start R from a RRT repository R will use the repository specific `.Rprofile` file and look for packages in the repository to install instead of the global R packages library. 
-
 ### Clean packages
 
 Defaults to your current working directory, and cleans out all installed packages, and their sources. Or you can pass in a list of packages in a vector or list. 
@@ -242,6 +238,11 @@ Defaults to your current working directory, and cleans out all installed package
 ```coffee
 rrt_sweep()
 ```
+
+
+### Starting R from a repo
+
+If you start R from a RRT repository R will use the repository specific `.Rprofile` file and look for packages in the repository to install instead of the global R packages library. 
 
 ### Get packages from Marmoset 
 
