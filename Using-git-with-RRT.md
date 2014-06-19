@@ -30,7 +30,53 @@ Start at the `git-scm` [downloads page](http://git-scm.com/downloads) to install
 
 There are many ways to use git. You can use git from the command line/terminal if you want, or from within the RStudio IDE. A third option, which is show below, is using the R package `git2r`, which wraps the `libgit2` C library, within R itself. The advantage of this 3rd option is that you don't have to leave R to take advantage of git version control.  
 
-#### Install git2r
+#### git2r
+
+Install git2r
+
+```coffee
+install.packages("devtools")
+library("devtools")
+devtools::install_github("ropensci/git2r")
+library("git2r")
+```
+
+#### Initialize git
+
+`init` initializes a git repo in your current RRT repository
+
+```coffee
+repo <- init("path/to/RRT/repository")
+```
+
+#### Add files to be tracked
+
+Add one file at a time.
+
+```coffee
+add(object=repo, path="code.R")
+```
+
+#### Commit files
+
+```coffee
+commit(object=repo, message="I changed the plotting function to output a jpg")
+```
+
+#### Create a remote repository
+
+```coffee
+rrt_github(name="helloworld", description='description of repository')
+```
+
+#### Push files to the remote repository
+
+.... 
+
+
+#### git2r
+
+Install git2r
 
 ```coffee
 install.packages("devtools")
@@ -68,6 +114,7 @@ commit(object=repo, message="I changed the plotting function to output a jpg")
 ```
 
 
+
 ### Collaborate or Share
 
 Using git locally is great for tracking changes. However, to collaborate with others, and to have a backup online, and take advantage of others finding your great work, it's a good idea to host your git repos on the web. The most widely used is Github. Another we'll show it Bitbucket. 
@@ -86,3 +133,5 @@ rrt_github(name="helloworld", description='description of repository')
 ```coffee
 rrt_bitbucket(name="newrepo", description="description of repository")
 ```
+
+Both of these functions will ask for your username and password if they are not already stored in your `.Rprofile` file. The result of each function is a new Github or Bitbucket repository, and opens up in your default browser on function exit. 
