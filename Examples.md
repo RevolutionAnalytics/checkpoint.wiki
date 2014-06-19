@@ -256,22 +256,29 @@ Snapshots are done a number of times each day, so a date input is used to check 
 
 ```r
         snapshots
-1 2014-06-17_0227
-2 2014-06-17_0229
-3 2014-06-17_0500
-4 2014-06-17_0800
-5 2014-06-17_1100
-6 2014-06-17_1400
-7 2014-06-17_1700
-8 2014-06-17_2000
-9 2014-06-17_2300
+1 2014-06-19_0053
+2 2014-06-19_0103
+3 2014-06-19_0111
+4 2014-06-19_0126
+5 2014-06-19_0136
+6 2014-06-19_0802
+7 2014-06-19_0817
+8 2014-06-19_1100
+9 2014-06-19_1400
 
 More than one snapshot matching your date found 
 Enter rownumber of snapshot (other inputs will return 'NA'):
 
-1: 1
-receiving file list ... done
+1: 9
+receiving file list ... 
+4 files to consider
+ggplot2/
+ggplot2/ggplot2_1.0.0.tar.gz
+       2.35M 100%    2.07MB/s    0:00:01 (xfer#1, to-check=2/4)
+plyr/
+plyr/plyr_1.8.1.tar.gz
+     393.23K 100%    1.99MB/s    0:00:00 (xfer#2, to-check=0/4)
 
-sent 36 bytes  received 61 bytes  38.80 bytes/sec
-total size is 1568423  speedup is 16169.31
+sent 125 bytes  received 2.75M bytes  1.10M bytes/sec
+total size is 2.74M  speedup is 1.00
 ```
