@@ -1,14 +1,13 @@
 **Installation**
 
-* [Linux](#linux)
-* [OSX](#osx)
+* [Linux/OSX](#linuxosx)
 * [Windows](#windows)
 
 To install R, go to the [CRAN home page](http://cran.r-project.org/)
 
-### Linux
+### Linux - OSX
 
-On Linux, get xml C library first (on the command line)
+You may need to install xml C library first (on the command line) (if you don't have them already)
 
 ```
 (sudo) apt-get update
