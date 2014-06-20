@@ -9,7 +9,8 @@
 * [Get a list of repositories within R](#get-a-list-of-repositories-within-r)
 * [Clean out packages from an RRT repository](#clean-packages)
 * [Starting R from a repo](#starting-r-from-a-repo)
-* [Get packages from Marmoset ](#get-packages-from-marmoset)
+* [Get packages from MRAN ](#get-packages-from-mran)
+* [Clean ('sweep') out all packages from your repository](#clean)
 
 ### Install `RRT`
 
@@ -244,7 +245,7 @@ rrt_sweep()
 
 If you start R from a RRT repository R will use the repository specific `.Rprofile` file and look for packages in the repository to install instead of the global R packages library. 
 
-### Get packages from Marmoset 
+### Get packages from MRAN 
 
 Note: this doesn't install them, only downloads them. 
 
@@ -282,3 +283,30 @@ plyr/plyr_1.8.1.tar.gz
 sent 125 bytes  received 2.75M bytes  1.10M bytes/sec
 total size is 2.74M  speedup is 1.00
 ```
+
+### Clean
+
+You can clean out all package sources and installed packages from your repository with a single easy to use function: `rrt_sweep()`. This defaults to work from your current working directory, and deletes all package sources and installed packages. This basically creates a clean slate in your `rrt/` directory in your respository. Your manifest file is unchanged though to retain metadata important to replication of your efforts.
+
+
+
+```r
+rrt_sweep()
+``` 
+
+```r
+Checking to make sure repository exists...
+Checing to make sure rrt directory exists inside your repository...
+Package sources removed
+Your repository packages successfully removed:
+abind
+doMC
+foreach
+iterators
+itertools
+plyr
+Rcpp
+testthat
+``` 
+
+This leaves you with all your personal files, your `rrt/` directory, and your manifest file intact. 
