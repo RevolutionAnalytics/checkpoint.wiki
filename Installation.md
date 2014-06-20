@@ -4,6 +4,8 @@
 * [OSX](#osx)
 * [Windows](#windows)
 
+To install R, go to the [CRAN home page](http://cran.r-project.org/)
+
 ### Linux
 
 On Linux, get xml C library first (on the command line)
@@ -48,4 +50,11 @@ asdfadf
 
 ### Windows
 
-asdf
+* Install [Rtools](http://cran.r-project.org/bin/windows/Rtools/)
+* Install the [devtools R package](https://github.com/hadley/devtools). You can install from source, or just install via `install.packages("devtools")`, or choose devtools from the R GUI. 
+* Then install `RRT`
+
+```coffee
+devtools::install_github("RevolutionAnalytics/RRT")
+library("RRT")
+```
