@@ -27,19 +27,19 @@ library("devtools")
 ```
 
 ```coffee
-devtools::install_github("andrie/miniCRAN")
+install_github("andrie/miniCRAN")
 ```
 
 _Optionally_, install `git2r` to use git from within R. `git2r` is in Enhances in `RRT`, so you don't need it to install `RRT`
 
 ```coffee
-devtools::install_github("ropensci/git2r")
+install_github("ropensci/git2r")
 ```
 
 Then install `RRT`
 
 ```coffee
-devtools::install_github("RevolutionAnalytics/RRT")
+install_github("RevolutionAnalytics/RRT")
 library("RRT")
 ```
 
@@ -52,9 +52,15 @@ asdfadf
 
 * Install [Rtools](http://cran.r-project.org/bin/windows/Rtools/)
 * Install the [devtools R package](https://github.com/hadley/devtools). You can install from source, or just install via `install.packages("devtools")`, or choose devtools from the R GUI. 
+* Install `miniCRAN`
+
+```coffee
+install_github("andrie/miniCRAN")
+```
+
 * Then install `RRT`
 
 ```coffee
-devtools::install_github("RevolutionAnalytics/RRT")
+install_github("RevolutionAnalytics/RRT")
 library("RRT")
 ```
