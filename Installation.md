@@ -2,19 +2,18 @@
 
 * [Linux/OSX](#linux---osx)
 * [Windows](#windows)
+* [git](#git)
 
 To install R, go to the [CRAN home page](http://cran.r-project.org/)
 
 ### Linux - OSX
 
-You may need to install xml C library first (on the command line) (if you don't have them already)
+On Linux, you may need to install xml C library first (on the command line) (if you don't have them already). You may need libcurl too. Do report in the issues tab if you run into this problem. On OSX, I believe xml and curl C libraries are installed by default on your machine. 
 
 ```
 (sudo) apt-get update
 (sudo) apt-get install r-cran-xml
 ```
-
-You may need libcurl too. Do report in the issues tab if you run into this problem.
 
 Get dependency `miniCRAN` that is not on CRAN
 
@@ -27,12 +26,6 @@ library("devtools")
 
 ```coffee
 install_github("andrie/miniCRAN")
-```
-
-_Optionally_, install `git2r` to use git from within R. `git2r` is in Enhances in `RRT`, so you don't need it to install `RRT`
-
-```coffee
-install_github("ropensci/git2r")
 ```
 
 Then install `RRT`
@@ -62,4 +55,12 @@ install_github("andrie/miniCRAN")
 ```coffee
 install_github("RevolutionAnalytics/RRT")
 library("RRT")
+```
+
+### git
+
+_Optionally_, install `git2r` to use git from within R. `git2r` is in Enhances in `RRT`, so you don't need it to install `RRT`
+
+```coffee
+install_github("ropensci/git2r")
 ```
