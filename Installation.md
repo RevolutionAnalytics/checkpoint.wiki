@@ -1,5 +1,11 @@
 **Installation**
 
+* [Linux](#linux)
+* [OSX](#osx)
+* [Windows](#windows)
+
+### Linux
+
 On Linux, get xml C library first (on the command line)
 
 ```
@@ -34,3 +40,12 @@ Then install `RRT`
 devtools::install_github("RevolutionAnalytics/RRT")
 library("RRT")
 ```
+
+### OSX
+
+
+asdfadf
+
+### Windows
+
+asdf
