@@ -1,11 +1,11 @@
-* [What is Marmoset?](#what-is-marmoset)
-* [MRAN](#mran-marmoset-r-archive-network)
+* [What is MRAN?](#what-is-mran)
+* [MRAN](#mran-mran-r-archive-network)
 * [Diffs](#Diffs)
 * [Metadata](#Metadata)
 
-### What is Marmoset?
+### What is MRAN?
 
-Marmoset is a distribution of R that focuses on reproducibility.  
+MRAN is a distribution of R that focuses on reproducibility.  
 Current feature sets include the Reproducible R Toolkit (RRT)
 
 ### MRAN (Marmoset R Archive Network)
