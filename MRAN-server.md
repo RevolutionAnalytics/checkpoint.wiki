@@ -1,22 +1,34 @@
 * [What is MRAN?](#what-is-mran)
 * [MRAN](#mran-mran-r-archive-network)
-* [Diffs](#Diffs)
+* [How are snapshots created?] (#How are snapshots created)
+* [Important note regarding dates] (#Important note regarding dates)
+* [Difference between different snapshots of MRAN](# Difference between different snapshots of MRAN)
 * [Metadata](#Metadata)
 
 ### What is MRAN?
-
-MRAN is a distribution of R that focuses on reproducibility.  
-Current feature sets include the Reproducible R Toolkit (RRT)
+Short Description:  
+MRAN is a server side component that works hand-in-hand with the client side RRT package.  
 
 ### MRAN (Marmoset R Archive Network)
+Long Description:  
+MRAN is downstream snapshot of CRAN. The main differentiation of MRAN to CRAN is that MRAN consists of a series of snapshots that are taken every three hours using a script that points to the master CRAN server in Vienna, Austria.  
+Each MRAN snapshot holds all source versions of a package in the same per-package directory on the MRAN server.  i.e. mran.revolutionanalytics.com/snapshots/2014-06-26_1400/zoo
 
-MRAN is downstream snapshot of CRAN. MRAN is a series of snapshots that are taken X times per day, and each snapshot holds all versions of a package conveniently in the same location. Snapshots are created using [ZFS](http://open-zfs.org/wiki/Main_Page). The MRAN server is specifically using [ZFS-on-Linux](http://zfsonlinux.org/).  
-ZFS was chosen as the snapshot method for MRAN as it works on the block level, not the file level like many other tools. It is also very space efficient. ZFS snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.  
-MRAN snapshots are taken using the GMT time zone as the basis for dates.  
+### How are snapshots created?
+Snapshots are created using [ZFS](http://open-zfs.org/wiki/Main_Page). The MRAN server is specifically using [ZFS-on-Linux](http://zfsonlinux.org/).  
+ZFS was chosen as the snapshot method for MRAN as it works on the block level, not the file level like many other tools. It is efficient for storing binary files, unlike other tools such as git, mercurial or subversion.  
+ZFS is also very space efficient: ZFS snapshots only take up the amount of space that has changed between the snapshot and the 'live' file system. i.e. very small when looking at the daily churn of R packages, but great space savings when looking at the ecosystem of packages hosted on CRAN as a whole over the course of a year.  
+A current overview of space usage on the current MRAN server can be found at:  
+http://mran.revolutionanalytics.com/accounting.txt  
+All MRAN snapshots are exposed at:  
+http://marmoset.revolutionanalytics.com/snapshots/
+
+  
+### Important note regarding dates:  
+MRAN snapshots are taken using the UTC time zone as the basis for dates.  
  
-All MRAN snapshots are exposed at http://marmoset.revolutionanalytics.com/snapshots/
 
-### Diffs
+### Difference between different snapshots of MRAN
 
 The `zfs diff` command is the method that diffs are created with. Diffs are taken between the most recent snapshot and the previous snapshot so that RRT or a user can compare differences between them.  
 
