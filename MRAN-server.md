@@ -2,8 +2,8 @@
 * [MRAN](#mran-mran-r-archive-network)
 * [How are snapshots created?](#How are snapshots created)
 * [Important note regarding dates](#Important note regarding dates)
-* [Difference between different snapshots of MRAN](# Difference between different snapshots of MRAN)
-* [Metadata](#Metadata)
+* [Difference between snapshots of MRAN](# Difference between different snapshots of MRAN)
+* [Metadata and RRT integration](#Metadata and RRT integration)
 
 ### What is MRAN?
 MRAN is a server side component that works hand-in-hand with the client side
@@ -30,7 +30,7 @@ R ecosystem.
 ZFS was chosen as the snapshot method for MRAN as it works on the block level,
 not the file level like many other tools. It is efficient for storing binary
 files, unlike other tools such as git, mercurial or subversion.
-ZFS is also very space efficient: ZFS snapshots only take up the amount of
+ZFS is very space efficient: ZFS snapshots only take up the amount of
 space that has changed between the snapshot and the 'live' file system. i.e.
 very small when looking at the daily churn of R packages, but great space
 savings when looking at the ecosystem of packages hosted on CRAN as a whole
@@ -45,19 +45,19 @@ http://marmoset.revolutionanalytics.com/snapshots/
 MRAN snapshots are taken using the UTC time zone as the basis for dates.
 
 
-### Difference between different snapshots of MRAN
+### Differences between snapshots of MRAN
 
 The `zfs diff` command is the method that diffs are created with.
 Diffs are taken between the most recent snapshot and the previous
-snapshot so that RRT or a user can compare differences between them.
+snapshot so that RRT or a user can compare differences between them
+at any point in time.
 
-The output of the diffs are exposed at:
+The output of the diffs are exposed at:  
 http://marmoset.revolutionanalytics.com/diffs/
 
-### Metadata
+### Metadata and RRT integration
 
-RRT creates metadata from each 3 hour snapshot of source packages.
+mran_metadata.R creates metadata from each snapshot of source packages.
 Right now it only holds basic metadata, but will hold additional
 metadata in the future. All metadata is exposed at:  
-
 http://marmoset.revolutionanalytics.com/metadata/
