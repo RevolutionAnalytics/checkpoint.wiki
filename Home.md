@@ -4,4 +4,8 @@
 
 ## Where to get started? 
 
-Check out [Installation](https://github.com/RevolutionAnalytics/RRT/wiki/Installation) and [Examples](https://github.com/RevolutionAnalytics/RRT/wiki/Examples)
+Check out: 
+
+* [Installation](https://github.com/RevolutionAnalytics/RRT/wiki/Installation) 
+* [Examples](https://github.com/RevolutionAnalytics/RRT/wiki/Examples)
+* [How do I?](https://github.com/RevolutionAnalytics/RRT/wiki/How)
