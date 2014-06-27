@@ -9,4 +9,4 @@ Check out:
 * [Installation](https://github.com/RevolutionAnalytics/RRT/wiki/Installation) 
 * [Examples](https://github.com/RevolutionAnalytics/RRT/wiki/Examples)
 * [How do I?](https://github.com/RevolutionAnalytics/RRT/wiki/How-Do-I%3F)
-* [An ideal RRT workflow](https://github.com/RevolutionAnalytics/RRT/wiki/Workflow)
+* [Use cases: various workflows](https://github.com/RevolutionAnalytics/RRT/wiki/Use-cases)
