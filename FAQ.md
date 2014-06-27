@@ -23,4 +23,4 @@ Github:
 
 ### What's a .yml file
 
-`.yml` is a [yaml file](http://en.wikipedia.org/wiki/Yaml). This is a standard way to define configuration settings across languages. 
+`.yml` is a [yaml file](http://en.wikipedia.org/wiki/Yaml). This is a standard way to define configuration settings across languages. It's contents are just plain text - you can open it in any text editor, or print on the command line like `cat rrt_manifest.yml`
