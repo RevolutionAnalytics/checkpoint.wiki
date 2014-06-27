@@ -8,4 +8,4 @@ Check out:
 
 * [Installation](https://github.com/RevolutionAnalytics/RRT/wiki/Installation) 
 * [Examples](https://github.com/RevolutionAnalytics/RRT/wiki/Examples)
-* [How do I?](https://github.com/RevolutionAnalytics/RRT/wiki/How)
+* [How do I?](https://github.com/RevolutionAnalytics/RRT/wiki/How-Do-I%3F)
