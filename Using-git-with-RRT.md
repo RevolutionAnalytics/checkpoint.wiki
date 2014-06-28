@@ -1,11 +1,12 @@
 * [What is git?](#what-is-git)
 * [git setup](#git-setup)
-* [git in RRT](#git-in-rrt)
+* [git in RRT via git2r](#git-in-rrt)
     * [Install git2r](#install-git2r)
     * [Initialize git](#initialize-git)
     * [Add files to be tracked](#add-files-to-be-tracked)
     * [Commit files](#commit-files)
     * [Push to remote repository](#push-to-remote-repository)
+* [wrappers for git2r in RRT](#git2r-wrappers)
 * [Collaborate/Share](#collaborate-or-share)
     * [Github](#github)
     * [Bitbucket](#bitbucket)
@@ -115,6 +116,24 @@ commit(object=repo, message="I changed the plotting function to output a jpg")
 # Not done yet
 ```
 
+
+### git2r Wrappers
+
+`git2r` has easy to use functions for working with git. However, if you are less familiar with git, an/or just want life to be easier, we have created a few helper functions to use git within `RRT`. 
+
+Here's a workflow you can use with RRT functions:
+
+Git - setup
+
+```r
+git_setup()
+```
+
+Git add and commit files
+
+```r
+git_add_commit()
+```
 
 
 ### Collaborate or Share
