@@ -11,6 +11,7 @@
 * [Starting R from a repo](#starting-r-from-a-repo)
 * [Get packages from MRAN ](#get-packages-from-mran)
 * [Clean ('sweep') out all packages from your repository](#clean)
+* [Note about RStudio](#notes)
 
 ### Install `RRT`
 
@@ -310,3 +311,7 @@ testthat
 ``` 
 
 This leaves you with all your personal files, your `rrt/` directory, and your manifest file intact. 
+
+### Notes
+
+When using RStudio, the IDE wants to restart on before certain package installations. This can be solved by running R in your terminal, or just running R.app. I'll try to fix this ASAP. 
