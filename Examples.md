@@ -54,8 +54,10 @@ library("RRT")
 
 #### Create a repo without user input
 
+Create a folder that you want your project in, *OR* go to a folder you already have a project in. Let's say the folder is called `~/mynewrepository`. Then run:
+
 ```r
-rrt_init("~/mynewrepository")
+rrt(snapshotdate = "2014-07-14")
 ```
 
 ```r
@@ -75,7 +77,7 @@ You should now have a RRT repository
 This process will ask you questions
 
 ```r
-rrt_init(interactive=TRUE)
+rrt(snapshotdate = "2014-07-14", interactive=TRUE)
 ```
 
 ```r
@@ -113,10 +115,10 @@ Writing repository manifest...
 
 ### Refresh repository
 
-`rrt_refresh()` is used to update the packages installed locally in your repository by looking through the repository files again for new packages. After we initiated a new repo above with `rrt_init()` we may add some code in a `code.R` file. Then we want to update the packages in the repo, which can be done with `rrt_refresh()`. 
+To make `RRT` as simple as possible, there is a function called `rrt_refresh()`, used to update the packages installed locally in your repository by looking through the repository files again for new packages. However, you only need to run `rrt()` again, as we know you already have an `RRT` repository, so we run `rrt_refresh()` instead of `rrt_init()`. After we initiated a new repo above with `rrt_init()` we may add some code in a `code.R` file. Then we want to update the packages in the repo, which can be done with `rrt()`. Note that we don't have to pass in the repo path (unless your current working directory isn't the folder in question) or the `snapshotdate` parameter. 
 
 ```r
-rrt_refresh("~/mynewrepository")
+rrt()
 ```
 
 ```r
@@ -142,26 +144,11 @@ Writing repository manifest...
 >>> RRT refresh completed.
 ```
 
-As you can see `rrt_refresh()` scans the repo for new packages used, downloads them if any new ones, and updates the manifest file.
+As you can see `rrt()` scans the repo for new packages used, downloads them if any new ones, and updates the manifest file.
 
 ### Install packages
 
-`rrt_init()` and `rrt_refresh()` do not install any packages. Packages are downloaded, but not installed yet. The installation process is separate on purpose, but if needed could become part of the initialization and/or refresh functions. 
-
-`rrt_install()` installs packages into the repository itself
-
-```r
-rrt_install("~/mynewrepository")
-```
-
-```r
-Checking to make sure repository exists...
-Checing to make sure rrt directory exists inside your repository...
-Looking for packages used in your repository...
-Installing packages...
-
-...cutoff
-```
+In addition to downloading packages, `rrt()` installs any packages that are downloaded, but not yet installed. The package download and installation steps are separate, but we do them all in one step with the `rrt()` function so you don't have to worry about it. 
 
 ### Package compatibility check
 
@@ -251,39 +238,10 @@ If you start R from a RRT repository R will use the repository specific `.Rprofi
 Note: this doesn't install them, only downloads them. 
 
 ```r
-pkgs_marmoset(pkgs=c("plyr","ggplot2"), outdir="~/marmoset_snaps/stuff/")
+install_mran(...)
 ```
 
-Snapshots are done a number of times each day, so a date input is used to check what snapshots are available for that date. If there is more than one, the options are listed, and you press the number of the row that corresponds to the snapshot you want to use. Then `rsync` is used to download the package(s) to the directory you specify in the `outdir` parameter. Currently, you have to specify package and version number as `package_ver`.
-
-```r
-        snapshots
-1 2014-06-19_0053
-2 2014-06-19_0103
-3 2014-06-19_0111
-4 2014-06-19_0126
-5 2014-06-19_0136
-6 2014-06-19_0802
-7 2014-06-19_0817
-8 2014-06-19_1100
-9 2014-06-19_1400
-
-More than one snapshot matching your date found 
-Enter rownumber of snapshot (other inputs will return 'NA'):
-
-1: 9
-receiving file list ... 
-4 files to consider
-ggplot2/
-ggplot2/ggplot2_1.0.0.tar.gz
-       2.35M 100%    2.07MB/s    0:00:01 (xfer#1, to-check=2/4)
-plyr/
-plyr/plyr_1.8.1.tar.gz
-     393.23K 100%    1.99MB/s    0:00:00 (xfer#2, to-check=0/4)
-
-sent 125 bytes  received 2.75M bytes  1.10M bytes/sec
-total size is 2.74M  speedup is 1.00
-```
+**Note: This function isn't operational yet, but will be soon, and will behave much like `install_github()` from devtools package, but will get packages from MRAN**
 
 ### Clean
 
