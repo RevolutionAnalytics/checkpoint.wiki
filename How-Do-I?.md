@@ -7,7 +7,7 @@ You can:
 
 ### Load packages
 
-Just use `library` or `require` as you normally would
+Just use `library()` as you normally would. Packages from the library within your project will be loaded. **Beware:** that if a package you are loading is not in your project repository, but is in your global library of packages, it will load from the global library of packages. This is not good, and defeats the purpose of `RRT` to make work in R reproducible. 
 
 ### Version control my respository
 
@@ -15,4 +15,4 @@ See the [git wiki page](https://github.com/RevolutionAnalytics/RRT/wiki/Using-gi
 
 ### Share my RRT repository
 
-See `?rrt_share`
+A function in development (`?rrt_share`) attempts to make sharing easy whether via email, git, Github gist, etc. But this function is not currently accessible. 
