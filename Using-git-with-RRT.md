@@ -11,7 +11,7 @@
     * [Github](#github)
     * [Bitbucket](#bitbucket)
 
-__git integration within RRT is not currently supported, though you can always integrate git yourself__
+## __*******git integration within RRT is not currently supported, though you can always integrate git yourself*******__
 
 ### What is git?
 
