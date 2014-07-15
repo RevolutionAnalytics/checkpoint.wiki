@@ -11,7 +11,7 @@ cd yourrepo
 R
 ```
 
-Executing the command `R` will start R in that directory, and use the custom `.Rprofile` file that RRT creates for you XXX. If that repo is not an RRT repository yet, then simply run `rrt(snapshotdate="<date>")` to initialize your folder as an RRT repository.
+Executing the command `R` will start R in that directory, and use the custom `.Rprofile` file that RRT creates for you and the package directory in your project, instead of the global one. If that repo is not an RRT repository yet, then simply run `rrt(snapshotdate="<date>")` to initialize your folder as an RRT repository.
 
 ### From RStudio IDE
 
