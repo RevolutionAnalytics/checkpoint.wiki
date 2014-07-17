@@ -21,6 +21,22 @@ Github:
   - hadley/devtools
 ```
 
-### What's a .yml file
+### What's a .yml file?
 
 `.yml` is a [yaml file](http://en.wikipedia.org/wiki/Yaml). This is a standard way to define configuration settings across languages. It's contents are just plain text - you can open it in any text editor, or print on the command line like `cat rrt_manifest.yml`
+
+### How do I find out what packages are installed in my RRT repository?
+
+You can do this a number of ways, including looking manually in a file directory GUI tool on your computer, or in your IDE, or via `installed.packages(lib.loc = '<path to library in your repo>')`. 
+
+OR, you can use the convenience function we include in `RRT` to make it easy to find out what packages are installed. 
+
+```r
+rrt_installed_pkgs()
+```
+
+```r
+  Package Version
+1 stringr   0.6.2
+2  taxize   0.3.0
+```
