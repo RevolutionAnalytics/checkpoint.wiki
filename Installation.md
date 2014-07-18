@@ -38,11 +38,6 @@ asdfadf
 
 * Install [Rtools](http://cran.r-project.org/bin/windows/Rtools/)
 * Install the [devtools R package](https://github.com/hadley/devtools). You can install from source, or just install via `install.packages("devtools")`, or choose devtools from the R GUI. 
-* Install `miniCRAN`
-
-```coffee
-install_github("andrie/miniCRAN")
-```
 
 * Then install `RRT`
 
