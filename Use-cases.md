@@ -3,7 +3,7 @@
 Initialize an RRT repository (note that by default RRT functions work from the current working directory)
 
 ```r
-rrt_init()
+checkpoint(snapshotdate = "2014-07-11")
 ```
 
 Write some code, for example you may put the following code into a file called `code.R`
@@ -14,10 +14,10 @@ ggplot(mtcars, aes(mpg, cyl)) +
   geom_point()
 ```
 
-Then you can refresh the RRT repo
+Then you can refresh the RRT repo. No need to pass in the `snapshotdate` parameter again, just call `checkpoint()` with no parameters. 
 
 ```r
-rrt_refresh()
+checkpoint()
 ```
 
 Refreshing the repo looks for any new packages used in your code, and downloads those to your repository. 
@@ -26,6 +26,4 @@ Refreshing the repo looks for any new packages used in your code, and downloads 
 
 In this use case, you've already written some code and you want to make your work an RRT repository. 
 
-You still need to initialize the repository using `rrt_init()`. After initializing, if you make additional changes, remember to run `rrt_refresh()` again to pick up any code changes. 
-
-__Note about installation:__ Packages are not installed in your RRT repository using `rrt_init` and `rrt_refresh`. Those two functions only download packages. Run `rrt_install` to install packages in your repository. You may have a package installed in your global library directory on your machine, but `rrt_install` installs within your repository. 
+You still need to initialize the repository using `checkpoint()`. After initializing, if you make additional changes, remember to run `checkpoint()` again to pick up any code changes. 
