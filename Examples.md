@@ -57,7 +57,7 @@ library("RRT")
 Create a folder that you want your project in, *OR* go to a folder you already have a project in. Let's say the folder is called `~/mynewrepository`. Then run:
 
 ```r
-rrt(snapshotdate = "2014-07-14")
+checkpoint(snapshotdate = "2014-07-14")
 ```
 
 ```r
@@ -77,7 +77,7 @@ You should now have a RRT repository
 This process will ask you questions
 
 ```r
-rrt(snapshotdate = "2014-07-14", interactive=TRUE)
+checkpoint(snapshotdate = "2014-07-14", interactive=TRUE)
 ```
 
 ```r
@@ -115,10 +115,10 @@ Writing repository manifest...
 
 ### Refresh repository
 
-To make `RRT` as simple as possible, there is a function called `rrt_refresh()`, used to update the packages installed locally in your repository by looking through the repository files again for new packages. However, you only need to run `rrt()` again, as we know you already have an `RRT` repository, so we run `rrt_refresh()` instead of `rrt_init()`. After we initiated a new repo above with `rrt_init()` we may add some code in a `code.R` file. Then we want to update the packages in the repo, which can be done with `rrt()`. Note that we don't have to pass in the repo path (unless your current working directory isn't the folder in question) or the `snapshotdate` parameter. 
+To make `RRT` as simple as possible, there is a function called `rrt_refresh()`, used to update the packages installed locally in your repository by looking through the repository files again for new packages. However, you only need to run `checkpoint()` again, as we know you already have an `RRT` repository, so we run `rrt_refresh()` instead of `rrt_init()`. After we initiated a new repo above with `rrt_init()` we may add some code in a `code.R` file. Then we want to update the packages in the repo, which can be done with `checkpoint()`. Note that we don't have to pass in the repo path (unless your current working directory isn't the folder in question) or the `snapshotdate` parameter. 
 
 ```r
-rrt()
+checkpoint()
 ```
 
 ```r
@@ -144,11 +144,11 @@ Writing repository manifest...
 >>> RRT refresh completed.
 ```
 
-As you can see `rrt()` scans the repo for new packages used, downloads them if any new ones, and updates the manifest file.
+As you can see `checkpoint()` scans the repo for new packages used, downloads them if any new ones, and updates the manifest file.
 
 ### Install packages
 
-In addition to downloading packages, `rrt()` installs any packages that are downloaded, but not yet installed. The package download and installation steps are separate, but we do them all in one step with the `rrt()` function so you don't have to worry about it. 
+In addition to downloading packages, `checkpoint()` installs any packages that are downloaded, but not yet installed. The package download and installation steps are separate, but we do them all in one step with the `checkpoint()` function so you don't have to worry about it. 
 
 ### Package compatibility check
 
