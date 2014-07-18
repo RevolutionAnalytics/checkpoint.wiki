@@ -2,7 +2,7 @@ An RRT repository is a any normal folder you may have on your machine, except th
 
 ```
 myrepo - |
-         |- manifest.txt # user specified list of pkgs - this is not supported yet
+         |- manifest.yml # user specified list of pkgs - this is not supported yet
          |- code.R # any number of user supplied files
          |- rrt/ # this dir created by rr_init()
             |- x86_64-apple-darwin13.1.0/ # your operating system
@@ -10,5 +10,5 @@ myrepo - |
                            |-src/ # package sources (`tar.gz`) installed here
                            |-doMC/ # when installed, individual packages each have their own folder 
                            |-... # more packages
-            |- rrt_manifest.txt # RRT generated metadata file
+            |- rrt_manifest.yml # RRT generated metadata file
 ```
