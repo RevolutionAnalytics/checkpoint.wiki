@@ -15,17 +15,11 @@ On Linux, you may need to install xml C library first (on the command line) (if 
 (sudo) apt-get install r-cran-xml
 ```
 
-Get dependency `miniCRAN` that is not on CRAN
-
 In an `R` session
 
 ```coffee
 install.packages("devtools")
 library("devtools")
-```
-
-```coffee
-install_github("andrie/miniCRAN")
 ```
 
 Then install `RRT`
@@ -56,7 +50,7 @@ install_github("andrie/miniCRAN")
 install_github("RevolutionAnalytics/RRT")
 library("RRT")
 ```
-
+<!--
 ### git
 
 _Optionally_, install `git2r` to use git from within R. `git2r` is in Enhances in `RRT`, so you don't need it to install `RRT`
@@ -64,3 +58,4 @@ _Optionally_, install `git2r` to use git from within R. `git2r` is in Enhances i
 ```coffee
 install_github("ropensci/git2r")
 ```
+-->
