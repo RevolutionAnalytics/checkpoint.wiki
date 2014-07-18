@@ -2,7 +2,6 @@
 
 * [Linux/OSX](#linux---osx)
 * [Windows](#windows)
-* [git](#git)
 
 To install R, go to the [CRAN home page](http://cran.r-project.org/)
 
@@ -28,11 +27,6 @@ Then install `RRT`
 install_github("RevolutionAnalytics/RRT")
 library("RRT")
 ```
-
-### OSX
-
-
-asdfadf
 
 ### Windows
 
