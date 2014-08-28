@@ -40,3 +40,28 @@ rrt_installed_pkgs()
 1 stringr   0.6.2
 2  taxize   0.3.0
 ```
+
+### How do I remove Cygwin warning in Windows?
+
+If you are running Windows with Cygwin, you might get warnings like this:
+
+```
+cygwin warning:
+  MS-DOS style path detected: C:/Users/setup/Documents/scottsnewrepo/rrt/lib/x86_64-w64-mingw32/3.1.0/src/contrib/stringr_0.6.2.tar.gz
+  Preferred POSIX equivalent is: /cygdrive/c/Users/setup/Documents/scottsnewrepo/rrt/lib/x86_64-w64-mingw32/3.1.0/src/contrib/stringr_0.6.2.tar.gz
+  CYGWIN environment variable option "nodosfilewarning" turns off this warning.
+  Consult the user's guide for more details about POSIX paths:
+    http://cygwin.com/cygwin-ug-net/using.html#using-pathnames
+```
+
+The fix is to create an environment variable called CYGWIN and assign it the value "nodosfilewarning".
+
+The R code to fix this is:
+
+    if(.Platform$OS.type == "windows" & !Sys.getenv("CYGWIN") == "nodosfilewarning") Sys.setenv(CYGWIN="nodosfilewarning")
+
+To read the value, use:
+
+    Sys.getenv("CYGWIN")
+
+Note: If you have an R session open (or RStudio open) you need to close and restart the R session. Otherwise the environment variable won't be available to R
