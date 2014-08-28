@@ -12,11 +12,9 @@ The goal of MRAN is to better organize the various places that R packages
 live on CRAN, and add point in time capabilities.
 
 ### In detail - MRAN (Marmoset R Archive Network)
-MRAN is downstream snapshot of CRAN. The main differentiation of MRAN to CRAN
-is that MRAN consists of a series of snapshots that are taken every three
-hours using a script that points to the master CRAN server in Vienna, Austria.
-Each MRAN snapshot holds all source versions of a package in the same
-per-package directory on the MRAN server, i.e. mran.revolutionanalytics.com/snapshots/2014-06-26_1400/zoo
+MRAN is downstream snapshot of CRAN. The main differentiation of MRAN to CRAN is that MRAN consists of a series of snapshots that are taken every three hours using a script that points to the master CRAN server in Vienna, Austria.
+
+Each MRAN snapshot holds all source versions of a package in the same per-package directory on the MRAN server, e.g. `mran.revolutionanalytics.com/snapshots/2014-06-26_1400/zoo`
 
 ### How are snapshots created?
 
