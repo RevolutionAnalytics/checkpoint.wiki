@@ -1,1 +1,0 @@
-For information about checkpoint-server, refer to https://github.com/RevolutionAnalytics/checkpoint-server
