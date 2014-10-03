@@ -1,13 +1,10 @@
 ## checkpoint
 
-Part of the Reproducible R Toolkit
+Part of the Reproducible R Toolkit:
 
-`checkpoint` is a package to help do reproducible work in R. 
+- `checkpoint` is a package to help do reproducible work in R. 
 
-
-## checkpoint-server
-
-For information about checkpoint-server, refer to https://github.com/RevolutionAnalytics/checkpoint-server
+- `checkpoint-server` is the server-side component. For information about checkpoint-server, refer to https://github.com/RevolutionAnalytics/checkpoint-server
 
 
 ## Examples
