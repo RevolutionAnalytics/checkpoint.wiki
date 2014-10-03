@@ -13,3 +13,7 @@ Check out:
 * [Use cases: various workflows](https://github.com/RevolutionAnalytics/checkpoint/wiki/Use-cases)
 * [FAQ](https://github.com/RevolutionAnalytics/checkpoint/wiki/FAQ)
 
+
+## checkpoint-server
+
+For information about checkpoint-server, refer to https://github.com/RevolutionAnalytics/checkpoint-server
