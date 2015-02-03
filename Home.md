@@ -70,7 +70,19 @@ However, the packages differ fundamentally in how they go about their business.
 
 `checkpoint` uses MRAN snapshots, daily snapshots of CRAN, to install packages.  Since Revolution Analytics built the server-side MRAN solution, it means the workload on the user is very low.  Simply include `checkpoint(...)` at the top of your script, and the `checkpoint` function automatically downloads all required packages.  To share your script, simply publish or email your work.
 
+- Checkpoint is simple
+- Reproducibility from one script
+- Simple for recipients to reproduce results
+- Only allows use of CRAN packages versions that have been tested together
+- Relies on availability of MRAN
+
 In contrast, `packrat` requires you to manage and publish all your packages.  Thus sharing a `packrat` project requires you to copy and upload all the required packages to a public location, e.g. github.
+
+- Packrat is flexible and powerful
+- Supports non-CRAN packages (e.g. github)
+- Allows mix-and-matching package versions
+- Requires shipping all package source
+- Requires recipients to build packages from source 
 
 # How does MRAN work?
 
