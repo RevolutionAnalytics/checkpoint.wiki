@@ -14,15 +14,17 @@ Part of the Reproducible R Toolkit:
 Create a folder that you want your project in, *OR* go to a folder you already have a project in. Let's say the folder is called `~/myproject`. Then run:
 
 ```r
-checkpoint(snapshotdate = "2015-01-01")
+checkpoint(snapshotDate = "2015-01-01")
 ```
 
 ### Refreshing the project
 
-To update the packages in the project, simply run `checkpoint()` again(). 
+Every time you run the `checkpoint()` function in a project, the entire project gets scanned again for any R scripts and required packages.
+
+To ensure all the package dependencies are installed, simply run `checkpoint()` again(). 
 
 ```r
-checkpoint(snapshotdate = "2014-09-17")
+checkpoint(snapshotDate = "2014-09-17")
 ```
 
 
@@ -35,7 +37,7 @@ library(checkpoint)
 checkpoint(snapshotDate = "2015-01-01") # Use desired snapshot date
 ```
 
-When you rund this code, the `checkpoint()` function scans through your entire proejct and looks for `libary()` and `require()` statements.
+When you rund this code, the `checkpoint()` function scans through your entire project and looks for `libary()` and `require()` statements.
 
 For example, if you have this script in your project, `checkpoint()` will recognize that `ggplot2` should be installed
 
@@ -106,7 +108,7 @@ No, the `checkpoint()` function does this automatically.  This is a big benefit 
 
 ## How do I remove .checkpoint folders?
 
-You can manually delete any snapshot folder in your `~/.checkpoint` home folder.  
+You can manually delete any snapshot folder in your `~/.checkpoint` home folder. This won’t harm any existing projects — the required package versions will simply be redownloaded next time the script is run.  
 
 # Other frequently asked questions
 
@@ -123,4 +125,6 @@ If you wish to manually add  specific packages, then take a look at `packrat` th
 ## How do I use a specific version of a package?
 
 To ensure you have a specific version of a package, you have to find a snapshot date that contains this version of the package.  Alternatively, use `packrat` instead of `checkpoint`.
+
+
 
