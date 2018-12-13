@@ -90,7 +90,7 @@ The reproducible R toolkit (RRT) consists of `checkpoint` and the server-side `c
 
 MRAN is the implementation of `checkpoint-server`.
 
-See http://projects.revolutionanalytics.com/documents/rrt/rrtpkgs/ for more information.
+See https://mran.microsoft.com/documents/rro/reproducibility#reproducibility for more information.
 
 # How to use checkpoint 
 
